@@ -16,7 +16,7 @@ tracks:
     upstream:
       datasource: github-releases
       depName: Sonarr/Sonarr
-      version: "5.0.0.3041"
+      version: "5.0.0.3119"
     prerelease: true
     tags:
       - "${version}-prerelease"
